@@ -10,27 +10,27 @@ Experiência com Python, Node.js, PHP e Java, e conhecimentos em Machine Learnin
 
 ## Stack
 
-| Categoria | Tecnologias |
-| :-- | :-- |
-| **Back-end** | Python (Django, FastAPI, Flask), Node.js / TypeScript (NestJS, Fastify, Express), PHP (Laravel, CodeIgniter), Java (Spring Boot) |
-| **Front-end** | React, Next.js, Vue.js, Nuxt.js, TypeScript, Tailwind CSS |
-| **Bancos de dados** | PostgreSQL, MySQL, Redis |
-| **Outras ferramentas** | Docker, Git, GitHub, GitLab, Azure DevOps, CI/CD, Wagtail CMS, MCP / Skills / Tools |
+| Categoria              | Tecnologias                                                                                                                      |
+| :--------------------- | :------------------------------------------------------------------------------------------------------------------------------- |
+| **Back-end**           | Python (Django, FastAPI, Flask), Node.js / TypeScript (NestJS, Fastify, Express), PHP (Laravel, CodeIgniter), Java (Spring Boot) |
+| **Front-end**          | React, Next.js, Vue.js, Nuxt.js, TypeScript, Tailwind CSS                                                                        |
+| **Bancos de dados**    | PostgreSQL, MySQL, Redis                                                                                                         |
+| **Outras ferramentas** | Docker, Git, GitHub, GitLab, Azure DevOps, CI/CD, Wagtail CMS, MCP / Skills / Tools                                              |
 
 ## Principais projetos
 
-| Projeto | Descrição | Stack |
-| :-- | :-- | :-- |
-| [dynamic-api](https://github.com/jotap1101/dynamic-api) | API REST com endpoint universal para CRUD em múltiplos bancos de dados | Python, Django, Django REST Framework, JWT |
-| [notifications-service](https://github.com/jotap1101/notifications-service) | Microsserviço de notificações | Node.js, TypeScript, Fastify |
-| [barbershop-scheduler-api](https://github.com/jotap1101/barbershop-scheduler-api) | API REST de agendamento de serviços | Python, Django |
+| Projeto                                                                           | Descrição                                                              | Stack                                      |
+| :-------------------------------------------------------------------------------- | :--------------------------------------------------------------------- | :----------------------------------------- |
+| [dynamic-api](https://github.com/jotap1101/dynamic-api)                           | API REST com endpoint universal para CRUD em múltiplos bancos de dados | Python, Django, Django REST Framework, JWT |
+| [notifications-service](https://github.com/jotap1101/notifications-service)       | Microsserviço de notificações                                          | Node.js, TypeScript, Fastify               |
+| [barbershop-scheduler-api](https://github.com/jotap1101/barbershop-scheduler-api) | API REST de agendamento de serviços                                    | Python, Django                             |
 
 ## Experiência
 
-- **Desenvolvedor Back-end**<br>Grupo Adriano Cobuccio | Ago 2026 - Atual
-- **Desenvolvedor Back-end (bolsista)**<br>IFSULDEMINAS, Reitoria | Dez 2025 - Dez 2026
-- **Desenvolvedor Full-Stack Júnior**<br>AIDA Business Intelligence | Out 2025 - Mar 2026
-- **Bolsista de Iniciação Científica (CNPq)**<br>IFSULDEMINAS, Campus Muzambinho | Ago 2023 - Ago 2024
+- Desenvolvedor Back-End: Grupo Adriano Cobuccio | Ago 2026 - Atual
+- Desenvolvedor Back-End (Bolsista): IFSULDEMINAS - Reitoria | Dez 2025 - Dez 2026
+- Desenvolvedor Full-Stack Júnior: AIDA Business Intelligence | Out 2025 - Mar 2026
+- Desenvolvedor Full-Stack (Bolsista CNPq - Iniciação Científica): IFSULDEMINAS - Campus Muzambinho | Ago 2023 - Ago 2024
 
 ## Métricas
 
