@@ -59,10 +59,16 @@ Bacharelado em Ciência da Computação — IFSULDEMINAS, Campus Muzambinho (mar
 
 ## Métricas
 
-<p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/stats-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/stats-light.svg"><img src="profile/stats-light.svg" alt="Estatísticas gerais do GitHub" height="195"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/top-langs-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/top-langs-light.svg"><img src="profile/top-langs-light.svg" alt="Linguagens mais utilizadas" height="195"></picture>
-</p>
+<table>
+  <tr>
+    <td width="50%" align="center">
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/stats-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/stats-light.svg"><img src="profile/stats-light.svg" alt="Estatísticas gerais do GitHub" width="100%"></picture>
+    </td>
+    <td width="50%" align="center">
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/top-langs-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/top-langs-light.svg"><img src="profile/top-langs-light.svg" alt="Linguagens mais utilizadas" width="100%"></picture>
+    </td>
+  </tr>
+</table>
 
 <p align="center">
 <a href="https://github.com/jotap1101"><picture><source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=jotap1101&hide_border=true&locale=pt_BR&date_format=j%20M%5B%20Y%5D&background=0d1117&stroke=30363d&ring=58a6ff&fire=58a6ff&currStreakNum=e6edf3&sideNums=e6edf3&currStreakLabel=58a6ff&sideLabels=8b949e&dates=8b949e"><source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com/?user=jotap1101&hide_border=true&locale=pt_BR&date_format=j%20M%5B%20Y%5D&background=ffffff&stroke=d0d7de&ring=0969da&fire=0969da&currStreakNum=1f2328&sideNums=1f2328&currStreakLabel=0969da&sideLabels=656d76&dates=656d76"><img src="https://streak-stats.demolab.com/?user=jotap1101&hide_border=true&locale=pt_BR&date_format=j%20M%5B%20Y%5D&background=ffffff&stroke=d0d7de&ring=0969da&fire=0969da&currStreakNum=1f2328&sideNums=1f2328&currStreakLabel=0969da&sideLabels=656d76&dates=656d76" alt="Sequência de contribuições" width="100%"></picture></a>
