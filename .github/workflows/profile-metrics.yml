@@ -18,9 +18,9 @@ jobs:
     env:
       USERNAME: ${{ github.repository_owner }}
       # Dark palette (Primer)
-      DARK: bg_color=0d1117&title_color=e6edf3&text_color=8b949e&icon_color=c9d1d9&ring_color=58a6ff&border_color=30363d&hide_border=false&border_radius=6&disable_animations=true
+      DARK: bg_color=0d1117&title_color=e6edf3&text_color=8b949e&icon_color=c9d1d9&ring_color=58a6ff&hide_border=true&disable_animations=true
       # Light palette (Primer)
-      LIGHT: bg_color=ffffff&title_color=1f2328&text_color=656d76&icon_color=24292f&ring_color=0969da&border_color=d0d7de&hide_border=false&border_radius=6&disable_animations=true
+      LIGHT: bg_color=ffffff&title_color=1f2328&text_color=656d76&icon_color=24292f&ring_color=0969da&hide_border=true&disable_animations=true
     steps:
       - uses: actions/checkout@v6
 
@@ -28,7 +28,7 @@ jobs:
         uses: stats-organization/github-readme-stats-action@v2
         with:
           card: stats
-          options: username=${{ env.USERNAME }}&show_icons=true&card_width=420&custom_title=Resumo&${{ env.DARK }}
+          options: username=${{ env.USERNAME }}&show_icons=true&card_width=400&custom_title=Resumo&${{ env.DARK }}
           path: profile/stats-dark.svg
           token: ${{ secrets.GITHUB_TOKEN }}
 
@@ -36,7 +36,7 @@ jobs:
         uses: stats-organization/github-readme-stats-action@v2
         with:
           card: stats
-          options: username=${{ env.USERNAME }}&show_icons=true&card_width=420&custom_title=Resumo&${{ env.LIGHT }}
+          options: username=${{ env.USERNAME }}&show_icons=true&card_width=400&custom_title=Resumo&${{ env.LIGHT }}
           path: profile/stats-light.svg
           token: ${{ secrets.GITHUB_TOKEN }}
 
@@ -44,7 +44,7 @@ jobs:
         uses: stats-organization/github-readme-stats-action@v2
         with:
           card: top-langs
-          options: username=${{ env.USERNAME }}&layout=compact&card_width=420&custom_title=Linguagens&${{ env.DARK }}
+          options: username=${{ env.USERNAME }}&layout=compact&langs_count=8&card_width=400&custom_title=Linguagens&${{ env.DARK }}
           path: profile/top-langs-dark.svg
           token: ${{ secrets.GITHUB_TOKEN }}
 
@@ -52,7 +52,7 @@ jobs:
         uses: stats-organization/github-readme-stats-action@v2
         with:
           card: top-langs
-          options: username=${{ env.USERNAME }}&layout=compact&card_width=420&custom_title=Linguagens&${{ env.LIGHT }}
+          options: username=${{ env.USERNAME }}&layout=compact&langs_count=8&card_width=400&custom_title=Linguagens&${{ env.LIGHT }}
           path: profile/top-langs-light.svg
           token: ${{ secrets.GITHUB_TOKEN }}
 
@@ -60,6 +60,11 @@ jobs:
         run: |
           python3 .github/scripts/monochrome.py profile/top-langs-dark.svg dark
           python3 .github/scripts/monochrome.py profile/top-langs-light.svg light
+
+      - name: Activity graph (dark and light)
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python3 .github/scripts/activity_graph.py "$USERNAME" profile/activity-dark.svg profile/activity-light.svg
 
       - name: Commit cards
         run: |
