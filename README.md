@@ -1,12 +1,12 @@
 # João Pedro Alves
 
-**Desenvolvedor Back-end**
+## Desenvolvedor Back-end
 
-Bacharelado em Ciência da Computação — IFSULDEMINAS, Campus Muzambinho (mar/2023 – mar/2027, previsão)
+Bacharel em Ciência da Computação e Técnico em Informática pelo IFSULDEMINAS, Campus Muzambinho.
+Atuação em desenvolvimento web com foco em back-end: arquitetura de software, APIs RESTful, modelagem de bancos de dados e conteinerização.
+Experiência com Python, Node.js, PHP e Java, e conhecimentos em Machine Learning e Deep Learning.
 
 <a href="https://github.com/jotap1101"><picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/GitHub-jotap1101-161b22?style=flat-square&logo=github&logoColor=c9d1d9&labelColor=161b22"><source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/GitHub-jotap1101-f6f8fa?style=flat-square&logo=github&logoColor=24292f&labelColor=f6f8fa"><img src="https://img.shields.io/badge/GitHub-jotap1101-f6f8fa?style=flat-square&logo=github&logoColor=24292f&labelColor=f6f8fa" alt="GitHub" height="20"></picture></a> <a href="https://linkedin.com/in/jotap1101/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/LinkedIn-jotap1101-161b22?style=flat-square&logo=linkedin&logoColor=c9d1d9&labelColor=161b22"><source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/LinkedIn-jotap1101-f6f8fa?style=flat-square&logo=linkedin&logoColor=24292f&labelColor=f6f8fa"><img src="https://img.shields.io/badge/LinkedIn-jotap1101-f6f8fa?style=flat-square&logo=linkedin&logoColor=24292f&labelColor=f6f8fa" alt="LinkedIn" height="20"></picture></a> <a href="mailto:jotap1101.joaopedro@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/E--mail-jotap1101.joaopedro%40gmail.com-161b22?style=flat-square&logo=gmail&logoColor=c9d1d9&labelColor=161b22"><source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/E--mail-jotap1101.joaopedro%40gmail.com-f6f8fa?style=flat-square&logo=gmail&logoColor=24292f&labelColor=f6f8fa"><img src="https://img.shields.io/badge/E--mail-jotap1101.joaopedro%40gmail.com-f6f8fa?style=flat-square&logo=gmail&logoColor=24292f&labelColor=f6f8fa" alt="E-mail" height="20"></picture></a>
-
----
 
 ## Stack
 
@@ -17,8 +17,6 @@ Bacharelado em Ciência da Computação — IFSULDEMINAS, Campus Muzambinho (mar
 | **Bancos de dados** | PostgreSQL · MySQL · Redis |
 | **Outras ferramentas** | Docker · Git · GitHub · GitLab · Azure DevOps · CI/CD · Wagtail CMS · MCP / Skills / Tools |
 
----
-
 ## Projetos
 
 | Projeto | Descrição | Stack |
@@ -26,8 +24,6 @@ Bacharelado em Ciência da Computação — IFSULDEMINAS, Campus Muzambinho (mar
 | [ai-resume-builder](https://github.com/jotap1101/ai-resume-builder) | SaaS de criação de currículos com IA | Gemini · Clerk · Stripe |
 | [notifications-service](https://github.com/jotap1101/notifications-service) | Microsserviço de notificações | Node.js · TypeScript · Fastify |
 | [barbershop-scheduler-api](https://github.com/jotap1101/barbershop-scheduler-api) | API REST de agendamento de serviços | Python · Django |
-
----
 
 ## Experiência
 
@@ -54,8 +50,6 @@ Bacharelado em Ciência da Computação — IFSULDEMINAS, Campus Muzambinho (mar
 - **Função:** Bolsista de Iniciação Científica (CNPq)
 - **Período:** ago/2023 – ago/2024
 - **Entrega:** API de integração entre sistemas e sistema de gestão da pecuária (Django, DRF, PostgreSQL)
-
----
 
 ## Métricas
 
