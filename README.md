@@ -27,10 +27,10 @@ Experiência com Python, Node.js, PHP e Java, e conhecimentos em Machine Learnin
 
 ## Experiência
 
-- Desenvolvedor Back-End: Grupo Adriano Cobuccio | Ago 2026 - Atual
-- Desenvolvedor Back-End (Bolsista): IFSULDEMINAS - Reitoria | Dez 2025 - Dez 2026
-- Desenvolvedor Full-Stack Júnior: AIDA Business Intelligence | Out 2025 - Mar 2026
-- Desenvolvedor Full-Stack (Bolsista CNPq - Iniciação Científica): IFSULDEMINAS - Campus Muzambinho | Ago 2023 - Ago 2024
+- **Desenvolvedor Back-End**: Grupo Adriano Cobuccio | Ago 2026 - Atual
+- **Desenvolvedor Back-End (Bolsista)**: IFSULDEMINAS - Reitoria | Dez 2025 - Dez 2026
+- **Desenvolvedor Full-Stack Júnior**: AIDA Business Intelligence | Out 2025 - Mar 2026
+- **Desenvolvedor Full-Stack (Bolsista CNPq - Iniciação Científica)**: IFSULDEMINAS - Campus Muzambinho | Ago 2023 - Ago 2024
 
 ## Métricas
 
