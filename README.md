@@ -2,38 +2,24 @@
 
 Engenharia de Software · Back-end & Web Full-Stack
 
-Bacharelado em Ciência da Computação — IFSULDEMINAS, Campus Muzambinho (2023 – mar/2027, previsão)
+Bacharelado em Ciência da Computação — IFSULDEMINAS (2023 – mar/2027, previsão)
 
 <a href="https://github.com/jotap1101"><picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/GitHub-jotap1101-161b22?style=flat-square&logo=github&logoColor=c9d1d9&labelColor=161b22"><source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/GitHub-jotap1101-f6f8fa?style=flat-square&logo=github&logoColor=24292f&labelColor=f6f8fa"><img src="https://img.shields.io/badge/GitHub-jotap1101-f6f8fa?style=flat-square&logo=github&logoColor=24292f&labelColor=f6f8fa" alt="GitHub" height="20"></picture></a> <a href="https://linkedin.com/in/jotap1101/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/LinkedIn-jotap1101-161b22?style=flat-square&logo=linkedin&logoColor=c9d1d9&labelColor=161b22"><source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/LinkedIn-jotap1101-f6f8fa?style=flat-square&logo=linkedin&logoColor=24292f&labelColor=f6f8fa"><img src="https://img.shields.io/badge/LinkedIn-jotap1101-f6f8fa?style=flat-square&logo=linkedin&logoColor=24292f&labelColor=f6f8fa" alt="LinkedIn" height="20"></picture></a> <a href="mailto:jotap1101.joaopedro@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/E--mail-jotap1101.joaopedro%40gmail.com-161b22?style=flat-square&logo=gmail&logoColor=c9d1d9&labelColor=161b22"><source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/E--mail-jotap1101.joaopedro%40gmail.com-f6f8fa?style=flat-square&logo=gmail&logoColor=24292f&labelColor=f6f8fa"><img src="https://img.shields.io/badge/E--mail-jotap1101.joaopedro%40gmail.com-f6f8fa?style=flat-square&logo=gmail&logoColor=24292f&labelColor=f6f8fa" alt="E-mail" height="20"></picture></a>
 
 ---
 
-## Resumo técnico
-
-Desenvolvimento web full-stack com ênfase em back-end: APIs REST, serviços em Python e Node.js/TypeScript, interfaces em React e Next.js.
-Entrega com Git, Docker, CI/CD e testes automatizados. Estudo e aplicação de IA no desenvolvimento (MCP, Skills, Tools).
-Pesquisa de graduação (2026): comparação entre CNNs e Vision Transformers (ViT) na identificação de lavouras de café no Sul de Minas Gerais.
-
----
-
 ## Stack
 
-| Área                  | Tecnologias                                                                          |
-| :-------------------- | :----------------------------------------------------------------------------------- |
-| Back-end              | Python (Django, FastAPI) · Node.js / TypeScript (Fastify)                            |
-| Front-end             | React · TypeScript · Next.js                                                         |
-| Entrega e IA aplicada | Git · GitHub · Docker · CI/CD · testes automatizados · deploy · MCP / Skills / Tools |
+| Área         | Tecnologias                                                        |
+| :----------- | :----------------------------------------------------------------- |
+| Back-end     | Python (Django, FastAPI) · Node.js / TypeScript (Fastify)          |
+| Front-end    | React · TypeScript · Next.js                                       |
+| Entrega e IA | Git · Docker · CI/CD · testes automatizados · MCP / Skills / Tools |
 
 <details>
 <summary>Stack complementar</summary>
 
-<br>
-
-| Área      | Tecnologias                                                                                                   |
-| :-------- | :------------------------------------------------------------------------------------------------------------ |
-| Back-end  | Java (Spring Boot) · PHP (CodeIgniter 3, Laravel) · Python (Flask) · Node.js (Express, Nest.js) · Wagtail CMS |
-| Front-end | HTML · CSS · JavaScript · Tailwind CSS · Bootstrap · jQuery                                                   |
-| Dados     | MySQL                                                                                                         |
+Java (Spring Boot) · PHP (CodeIgniter 3, Laravel) · Python (Flask) · Node.js (Express, Nest.js) · HTML · CSS · JavaScript · Tailwind CSS · Bootstrap · jQuery · MySQL · Wagtail CMS
 
 </details>
 
@@ -41,23 +27,21 @@ Pesquisa de graduação (2026): comparação entre CNNs e Vision Transformers (V
 
 ## Projetos
 
-| Projeto                  | Escopo técnico                                                                                                   | Stack                          | Link                                                                 |
-| :----------------------- | :--------------------------------------------------------------------------------------------------------------- | :----------------------------- | :------------------------------------------------------------------- |
-| ai-resume-builder        | Plataforma SaaS de criação de currículos: editor visual, geração de conteúdo, autenticação e pagamentos.         | Gemini · Clerk · Stripe        | [Repositório](https://github.com/jotap1101/ai-resume-builder)        |
-| webhook-inspect          | Captura, análise e depuração de webhooks em tempo real, com geração de código TypeScript assistida por IA.       | TypeScript                     | [Repositório](https://github.com/jotap1101/webhook-inspect)          |
-| smecv                    | Sistema web de utilidade pública para cadastro, busca e intermediação de currículos entre candidatos e empresas. | —                              | —                                                                    |
-| notifications-service    | Microsserviço para processamento escalável de notificações.                                                      | Node.js · TypeScript · Fastify | [Repositório](https://github.com/jotap1101/notifications-service)    |
-| barbershop-scheduler-api | API REST para gestão e agendamento de serviços.                                                                  | Python · Django                | [Repositório](https://github.com/jotap1101/barbershop-scheduler-api) |
+| Projeto                                                                           | Descrição                                     | Stack                   |
+| :-------------------------------------------------------------------------------- | :-------------------------------------------- | :---------------------- |
+| [ai-resume-builder](https://github.com/jotap1101/ai-resume-builder)               | SaaS de criação de currículos com IA          | Gemini · Clerk · Stripe |
+| [webhook-inspect](https://github.com/jotap1101/webhook-inspect)                   | Captura e depuração de webhooks em tempo real | TypeScript              |
+| [notifications-service](https://github.com/jotap1101/notifications-service)       | Microsserviço de notificações                 | Node.js · Fastify       |
+| [barbershop-scheduler-api](https://github.com/jotap1101/barbershop-scheduler-api) | API REST de agendamento de serviços           | Django                  |
 
 ---
 
 ## Experiência e pesquisa
 
-- **IFSULDEMINAS, Campus Muzambinho** — Pesquisa de graduação · 2026 · Comparação entre CNNs e ViT para identificação de lavouras de café.
-- **IFSULDEMINAS, Reitoria** — Bolsista remoto · dez/2025 – atual · Desenvolvimento técnico do novo portal institucional com Wagtail CMS, em colaboração com equipes de conteúdo e marketing.
-- **AIDA Business Intelligence** — Desenvolvedor Full-Stack Júnior · out/2025 – mar/2026 · Sistema de cotação de peças de corte a laser e sistema integrado de gestão (RH e Financeiro) com React, PHP (CodeIgniter 3) e MySQL.
-- **Programa Campus Inteligente, IFSULDEMINAS** — Bolsista de Iniciação Científica (CNPq) · ago/2023 – ago/2024 · Aplicação web de gestão para o setor de pecuária do campus e API dinâmica para integração entre aplicações do programa.
-- **IFSULDEMINAS, Campus Muzambinho** — Embaixador Estudantil Google.
+- **IFSULDEMINAS** · Pesquisa de graduação (2026) · CNNs vs. Vision Transformers na identificação de lavouras de café
+- **IFSULDEMINAS, Reitoria** · Bolsista remoto · dez/2025 – atual · Novo portal institucional (Wagtail CMS)
+- **AIDA Business Intelligence** · Desenvolvedor Full-Stack Júnior · out/2025 – mar/2026 · React, PHP (CodeIgniter 3), MySQL
+- **Campus Inteligente, IFSULDEMINAS** · Bolsista CNPq (IC) · ago/2023 – ago/2024 · Aplicação de gestão e API de integração
 
 ---
 
