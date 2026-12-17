@@ -12,44 +12,25 @@ Experiência com Python, Node.js, PHP e Java, e conhecimentos em Machine Learnin
 
 | Categoria | Tecnologias |
 | :-- | :-- |
-| **Back-end** | Python (Django, FastAPI, Flask) · Node.js / TypeScript (NestJS, Fastify, Express) · PHP (Laravel, CodeIgniter) · Java (Spring Boot) |
-| **Front-end** | React · Next.js · Vue.js · Nuxt.js · TypeScript · Tailwind CSS |
-| **Bancos de dados** | PostgreSQL · MySQL · Redis |
-| **Outras ferramentas** | Docker · Git · GitHub · GitLab · Azure DevOps · CI/CD · Wagtail CMS · MCP / Skills / Tools |
+| **Back-end** | Python (Django, FastAPI, Flask), Node.js / TypeScript (NestJS, Fastify, Express), PHP (Laravel, CodeIgniter), Java (Spring Boot) |
+| **Front-end** | React, Next.js, Vue.js, Nuxt.js, TypeScript, Tailwind CSS |
+| **Bancos de dados** | PostgreSQL, MySQL, Redis |
+| **Outras ferramentas** | Docker, Git, GitHub, GitLab, Azure DevOps, CI/CD, Wagtail CMS, MCP / Skills / Tools |
 
-## Projetos
+## Principais projetos
 
 | Projeto | Descrição | Stack |
 | :-- | :-- | :-- |
-| [ai-resume-builder](https://github.com/jotap1101/ai-resume-builder) | SaaS de criação de currículos com IA | Gemini · Clerk · Stripe |
-| [notifications-service](https://github.com/jotap1101/notifications-service) | Microsserviço de notificações | Node.js · TypeScript · Fastify |
-| [barbershop-scheduler-api](https://github.com/jotap1101/barbershop-scheduler-api) | API REST de agendamento de serviços | Python · Django |
+| [dynamic-api](https://github.com/jotap1101/dynamic-api) | API REST com endpoint universal para CRUD em múltiplos bancos de dados | Python, Django, Django REST Framework, JWT |
+| [notifications-service](https://github.com/jotap1101/notifications-service) | Microsserviço de notificações | Node.js, TypeScript, Fastify |
+| [barbershop-scheduler-api](https://github.com/jotap1101/barbershop-scheduler-api) | API REST de agendamento de serviços | Python, Django |
 
 ## Experiência
 
-### Grupo Adriano Cobuccio
-
-- **Função:** Desenvolvedor Back-end
-- **Período:** ago/2026 – atual
-- **Entrega:** manutenção do sistema de compras (Python, Flask) e desenvolvimento do sistema jurídico (Laravel, Nuxt.js)
-
-### IFSULDEMINAS, Reitoria
-
-- **Função:** Desenvolvedor Back-end (bolsista)
-- **Período:** dez/2025 – dez/2026
-- **Entrega:** novo portal institucional com Django, Wagtail, PostgreSQL, Redis e Docker
-
-### AIDA Business Intelligence
-
-- **Função:** Desenvolvedor Full-Stack Júnior
-- **Período:** out/2025 – mar/2026
-- **Entrega:** plataforma de cotação de corte industrial e sistema de RH (PHP, CodeIgniter, MySQL, React)
-
-### IFSULDEMINAS, Campus Muzambinho
-
-- **Função:** Bolsista de Iniciação Científica (CNPq)
-- **Período:** ago/2023 – ago/2024
-- **Entrega:** API de integração entre sistemas e sistema de gestão da pecuária (Django, DRF, PostgreSQL)
+- **Desenvolvedor Back-end**<br>Grupo Adriano Cobuccio | Ago 2026 - Atual
+- **Desenvolvedor Back-end (bolsista)**<br>IFSULDEMINAS, Reitoria | Dez 2025 - Dez 2026
+- **Desenvolvedor Full-Stack Júnior**<br>AIDA Business Intelligence | Out 2025 - Mar 2026
+- **Bolsista de Iniciação Científica (CNPq)**<br>IFSULDEMINAS, Campus Muzambinho | Ago 2023 - Ago 2024
 
 ## Métricas
 
