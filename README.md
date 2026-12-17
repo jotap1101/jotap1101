@@ -1,8 +1,8 @@
 # João Pedro Alves
 
-Engenharia de Software · Back-end & Web Full-Stack
+Desenvolvedor Back-end
 
-Bacharelado em Ciência da Computação — IFSULDEMINAS (2023 – mar/2027, previsão)
+Bacharelado em Ciência da Computação — IFSULDEMINAS, Campus Muzambinho (mar/2023 – mar/2027, previsão)
 
 <a href="https://github.com/jotap1101"><picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/GitHub-jotap1101-161b22?style=flat-square&logo=github&logoColor=c9d1d9&labelColor=161b22"><source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/GitHub-jotap1101-f6f8fa?style=flat-square&logo=github&logoColor=24292f&labelColor=f6f8fa"><img src="https://img.shields.io/badge/GitHub-jotap1101-f6f8fa?style=flat-square&logo=github&logoColor=24292f&labelColor=f6f8fa" alt="GitHub" height="20"></picture></a> <a href="https://linkedin.com/in/jotap1101/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/LinkedIn-jotap1101-161b22?style=flat-square&logo=linkedin&logoColor=c9d1d9&labelColor=161b22"><source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/LinkedIn-jotap1101-f6f8fa?style=flat-square&logo=linkedin&logoColor=24292f&labelColor=f6f8fa"><img src="https://img.shields.io/badge/LinkedIn-jotap1101-f6f8fa?style=flat-square&logo=linkedin&logoColor=24292f&labelColor=f6f8fa" alt="LinkedIn" height="20"></picture></a> <a href="mailto:jotap1101.joaopedro@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/E--mail-jotap1101.joaopedro%40gmail.com-161b22?style=flat-square&logo=gmail&logoColor=c9d1d9&labelColor=161b22"><source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/E--mail-jotap1101.joaopedro%40gmail.com-f6f8fa?style=flat-square&logo=gmail&logoColor=24292f&labelColor=f6f8fa"><img src="https://img.shields.io/badge/E--mail-jotap1101.joaopedro%40gmail.com-f6f8fa?style=flat-square&logo=gmail&logoColor=24292f&labelColor=f6f8fa" alt="E-mail" height="20"></picture></a>
 
@@ -10,16 +10,16 @@ Bacharelado em Ciência da Computação — IFSULDEMINAS (2023 – mar/2027, pre
 
 ## Stack
 
-| Área         | Tecnologias                                                        |
-| :----------- | :----------------------------------------------------------------- |
-| Back-end     | Python (Django, FastAPI) · Node.js / TypeScript (Fastify)          |
-| Front-end    | React · TypeScript · Next.js                                       |
-| Entrega e IA | Git · Docker · CI/CD · testes automatizados · MCP / Skills / Tools |
+| Área                     | Tecnologias                                                                                                                         |
+| :----------------------- | :---------------------------------------------------------------------------------------------------------------------------------- |
+| Linguagens e frameworks  | Python (Django, FastAPI, Flask) · Node.js / TypeScript (NestJS, Fastify, Express) · PHP (Laravel, CodeIgniter) · Java (Spring Boot) |
+| Dados                    | PostgreSQL · MySQL · Redis                                                                                                          |
+| Infraestrutura e entrega | Docker · Git · GitHub · GitLab · Azure DevOps · CI/CD · testes automatizados                                                        |
 
 <details>
 <summary>Stack complementar</summary>
 
-Java (Spring Boot) · PHP (CodeIgniter 3, Laravel) · Python (Flask) · Node.js (Express, Nest.js) · HTML · CSS · JavaScript · Tailwind CSS · Bootstrap · jQuery · MySQL · Wagtail CMS
+React · Next.js · Vue.js · Nuxt.js · Tailwind CSS · Wagtail CMS · Machine Learning e Deep Learning · MCP / Skills / Tools
 
 </details>
 
@@ -36,12 +36,12 @@ Java (Spring Boot) · PHP (CodeIgniter 3, Laravel) · Python (Flask) · Node.js 
 
 ---
 
-## Experiência e pesquisa
+## Experiência
 
-- **IFSULDEMINAS** · Pesquisa de graduação (2026) · CNNs vs. Vision Transformers na identificação de lavouras de café
-- **IFSULDEMINAS, Reitoria** · Bolsista remoto · dez/2025 – atual · Novo portal institucional (Wagtail CMS)
-- **AIDA Business Intelligence** · Desenvolvedor Full-Stack Júnior · out/2025 – mar/2026 · React, PHP (CodeIgniter 3), MySQL
-- **Campus Inteligente, IFSULDEMINAS** · Bolsista CNPq (IC) · ago/2023 – ago/2024 · Aplicação de gestão e API de integração
+- **Grupo Adriano Cobuccio** · Desenvolvedor Back-end · ago/2026 – atual · Sistemas corporativos internos: manutenção de sistema de compras (Python, Flask) e sistema jurídico (Laravel, Nuxt.js)
+- **IFSULDEMINAS, Reitoria** · Desenvolvedor Back-end, bolsista · dez/2025 – dez/2026 · Novo portal institucional (Django, Wagtail, PostgreSQL, Redis, Docker)
+- **AIDA Business Intelligence** · Desenvolvedor Full-Stack Júnior · out/2025 – mar/2026 · Plataforma de cotação de corte industrial e sistema de RH (PHP, CodeIgniter, MySQL, React)
+- **IFSULDEMINAS, Campus Muzambinho** · Bolsista de Iniciação Científica (CNPq) · ago/2023 – ago/2024 · API de integração entre sistemas e sistema de gestão da pecuária (Django, DRF, PostgreSQL)
 
 ---
 
